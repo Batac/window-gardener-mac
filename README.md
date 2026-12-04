@@ -1,5 +1,7 @@
 # 窗口园丁 · macOS 版（Window Gardener for macOS）
 
+**中文** | [English](README.en.md)
+
 一只戴草帽、穿薄荷绿毛衣的小黑猫，住在一个个窗口的上沿，顺手替你照看一排窗台小花。
 
 macOS 原生实现：Swift + AppKit + CoreGraphics，**单个 .app 约 11 MB，免安装、无第三方依赖、零系统权限**（不申请辅助功能、不申请录屏、不联网）。
@@ -31,7 +33,12 @@ macOS 原生实现：Swift + AppKit + CoreGraphics，**单个 .app 约 11 MB，�
 
 ## 下载
 
-不想自己编译：去 [Releases](https://github.com/Batac/window-gardener-mac/releases) 下 `window-gardener-macos.zip`，解压即用（安装/绕过 Gatekeeper 的说明见下）。
+不想自己编译：去 [Releases](https://github.com/Batac/window-gardener-mac/releases) 按芯片下对应那个包（安装/绕过 Gatekeeper 的说明见下）。
+
+| 芯片 | 文件 |
+|---|---|
+| Apple Silicon（M1 / M2 / M3 / M4…） | `window-gardener-macos-arm64.zip` |
+| Intel（x86_64） | `window-gardener-macos-x86_64.zip` |
 
 ## 构建与运行
 
@@ -41,7 +48,15 @@ git clone <this-repo> && cd window-gardener-mac
 open "dist/窗口园丁.app"
 ```
 
-`build.sh` 会编译 arm64 + x86_64 通用二进制、打包素材、生成图标、做 ad-hoc 签名。产物在 `dist/窗口园丁.app`，拷到「应用程序」里即可。
+`build.sh` 会分别编译 arm64 和 x86_64，打包素材、生成图标、做 ad-hoc 签名，产出两个包：
+
+```
+dist/arm64/窗口园丁.app          dist/window-gardener-macos-arm64.zip
+dist/x86_64/窗口园丁.app         dist/window-gardener-macos-x86_64.zip
+dist/SHA256SUMS.txt
+```
+
+拷到「应用程序」里即可。
 
 **未做代码签名与公证**，从网络下载后首次打开会被 Gatekeeper 拦一次：右键 → 打开，或
 
