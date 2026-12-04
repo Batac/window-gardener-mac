@@ -33,6 +33,17 @@
 
 校验和见 `SHA256SUMS.txt`。要求 **macOS 13 或更新**。
 
+## 🪟 Windows 版（原作者的）
+
+原项目本来就是 Windows 的。为了省得到处找，这里一并提供它最新发布的 Windows 包 —— **原样转载，未做任何修改**：
+
+| 平台 | 文件 | 大小 |
+|---|---|---|
+| Windows 10 / 11 x64 | `window-gardener-v1.1-win64.exe` | 9.8 MB |
+
+来源：[buyicxp/window-gardener v1.1.0](https://github.com/buyicxp/window-gardener/releases/tag/v1.1.0)（MIT，版权归原作者）。
+SHA-256：`074516cf1bc5c3cadfff285537fb9dd11de870e561bb6672491a510797af89e8`（与上游发布页一致）。
+
 ## 🚀 安装
 
 1. 解压，把 `窗口园丁.app` 拖进「应用程序」

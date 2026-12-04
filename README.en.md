@@ -39,6 +39,8 @@ Grab the package for your chip from [Releases](https://github.com/Batac/window-g
 | Apple Silicon (M1 / M2 / M3 / M4…) | `window-gardener-macos-arm64.zip` |
 | Intel (x86_64) | `window-gardener-macos-x86_64.zip` |
 
+The same release also carries the **original Windows build** published by the upstream author: `window-gardener-v1.1-win64.exe` (mirrored unmodified; copyright and license belong to [buyicxp/window-gardener](https://github.com/buyicxp/window-gardener)).
+
 Unzip and drag `窗口园丁.app` (Window Gardener) into `/Applications`.
 
 **The app is not code-signed or notarized**, so Gatekeeper will block the first launch. Right-click → Open, or:

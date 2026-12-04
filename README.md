@@ -41,6 +41,8 @@ macOS 原生实现：Swift + AppKit + CoreGraphics，**单个 .app 约 11 MB，�
 | Apple Silicon（M1 / M2 / M3 / M4…） | `window-gardener-macos-arm64.zip` |
 | Intel（x86_64） | `window-gardener-macos-x86_64.zip` |
 
+同一个 Release 里还放了**原作者发布的 Windows 版** `window-gardener-v1.1-win64.exe`（原样转载、未修改，版权与许可归 [buyicxp/window-gardener](https://github.com/buyicxp/window-gardener)）。
+
 ## 构建与运行
 
 ```bash
