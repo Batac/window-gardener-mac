@@ -37,6 +37,7 @@ macOS 原生实现：Swift + AppKit + CoreGraphics，**单个 .app 约 11 MB，�
 
 | 芯片 | 文件 |
 |---|---|
+| 通用（Apple Silicon + Intel 都能跑） | `window-gardener-macos-universal.zip` |
 | Apple Silicon（M1 / M2 / M3 / M4…） | `window-gardener-macos-arm64.zip` |
 | Intel（x86_64） | `window-gardener-macos-x86_64.zip` |
 
@@ -48,11 +49,12 @@ git clone <this-repo> && cd window-gardener-mac
 open "dist/窗口园丁.app"
 ```
 
-`build.sh` 会分别编译 arm64 和 x86_64，打包素材、生成图标、做 ad-hoc 签名，产出两个包：
+`build.sh` 会分别编译 arm64 和 x86_64，再用 `lipo` 合成通用包，生成图标、做 ad-hoc 签名，产出三个包：
 
 ```
-dist/arm64/窗口园丁.app          dist/window-gardener-macos-arm64.zip
-dist/x86_64/窗口园丁.app         dist/window-gardener-macos-x86_64.zip
+dist/arm64/窗口园丁.app           dist/window-gardener-macos-arm64.zip
+dist/x86_64/窗口园丁.app          dist/window-gardener-macos-x86_64.zip
+dist/universal/窗口园丁.app       dist/window-gardener-macos-universal.zip
 dist/SHA256SUMS.txt
 ```
 

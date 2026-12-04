@@ -35,8 +35,9 @@ Grab the package for your chip from [Releases](https://github.com/Batac/window-g
 
 | Chip | File |
 |---|---|
-| Apple Silicon (M1/M2/M3/M4…) | `window-gardener-macos-arm64.zip` |
-| Intel | `window-gardener-macos-x86_64.zip` |
+| Universal (runs on both Apple Silicon and Intel) | `window-gardener-macos-universal.zip` |
+| Apple Silicon (M1 / M2 / M3 / M4…) | `window-gardener-macos-arm64.zip` |
+| Intel (x86_64) | `window-gardener-macos-x86_64.zip` |
 
 Unzip and drag `窗口园丁.app` (Window Gardener) into `/Applications`.
 
@@ -54,7 +55,13 @@ cd window-gardener-mac
 ./build.sh
 ```
 
-`build.sh` builds both architectures into `dist/arm64/` and `dist/x86_64/`, then packages them as `dist/window-gardener-macos-arm64.zip` and `dist/window-gardener-macos-x86_64.zip` with SHA-256 checksums.
+`build.sh` compiles both architectures, combines them with `lipo` into a universal binary, and packages three zips (with SHA-256 checksums):
+
+```
+dist/window-gardener-macos-universal.zip
+dist/window-gardener-macos-arm64.zip
+dist/window-gardener-macos-x86_64.zip
+```
 
 ## Usage
 

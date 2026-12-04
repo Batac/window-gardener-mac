@@ -27,8 +27,9 @@
 
 | 芯片 | 文件 | 大小 |
 |---|---|---|
-| Apple Silicon（M1 / M2 / M3 / M4…） | `window-gardener-macos-arm64.zip` | 10.4 MB |
-| Intel（x86_64） | `window-gardener-macos-x86_64.zip` | 10.4 MB |
+| **通用**（Apple Silicon + Intel 都能跑，拿不准就下这个） | `window-gardener-macos-universal.zip` | 10.5 MB |
+| Apple Silicon（M1 / M2 / M3 / M4…） | `window-gardener-macos-arm64.zip` | 10.3 MB |
+| Intel（x86_64） | `window-gardener-macos-x86_64.zip` | 10.3 MB |
 
 校验和见 `SHA256SUMS.txt`。要求 **macOS 13 或更新**。
 
