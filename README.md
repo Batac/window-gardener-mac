@@ -29,6 +29,10 @@ macOS 原生实现：Swift + AppKit + CoreGraphics，**单个 .app 约 11 MB，�
 - macOS 13 或更新（在 macOS 27 / Apple Silicon 上开发与测试）
 - 构建需要 Xcode 或 Command Line Tools（`swiftc`）
 
+## 下载
+
+不想自己编译：去 [Releases](https://github.com/Batac/window-gardener-mac/releases) 下 `window-gardener-macos.zip`，解压即用（安装/绕过 Gatekeeper 的说明见下）。
+
 ## 构建与运行
 
 ```bash
